@@ -82,6 +82,16 @@ The project includes a two-page Power BI dashboard:
 
 Dashboard file: `dashboard/Zippto_Night_Owl_Dashboard.pbix`
 
+### Dashboard Preview
+
+#### 1. Executive Overview
+
+![Executive Overview](dashboard/screenshots/01-executive-overview.png)
+
+#### 2. City & Unit Economics
+
+![City & Unit Economics](dashboard/screenshots/02-city-unit-economics.png)
+
 ## Project Structure
 
 ```text
